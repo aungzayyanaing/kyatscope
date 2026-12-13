@@ -302,7 +302,7 @@ function calcShow(){
   if (d){
     if (CALC.cur === "Error") d.textContent = "Error";
     else if (CALC.cur.indexOf(".") >= 0 && !CALC.justEq && !CALC.waiting) d.textContent = CALC.cur;
-    else d.textContent = fmt(parseFloat(CALC.cur) || 0);
+    else { var p = CALC.cur.split("."); d.textContent = /[eE]/.test(CALC.cur) ? CALC.cur : Number(p[0]).toLocaleString("en-US") + (p[1] ? "." + p[1] : ""); }
   }
   if (h) h.textContent = CALC.hist;
 }
