@@ -434,7 +434,7 @@ function renderConverter(){
      page-global AS_OF: the aggregate advances AS_OF when ANY
      currency reports today, so a currency whose own refresh failed
      would otherwise print today's date next to yesterday's rate. */
-  var srcDay = (mode === "market" ? c.mDay : c.bDay) || SNAP_DAY;
+  var eff = rateOf(c); var srcDay = (eff.src === "market" ? c.mDay : c.bDay) || SNAP_DAY;
   var srcDate = isoOfDayId(srcDay);
   /* The loading note shows ONLY while THIS currency has not been
      attempted yet and a check is still in flight. The old gate
@@ -461,7 +461,7 @@ function renderConverter(){
     if (dnEl && !dnEl.hidden) showDetail(c, true);
   }
   convFactorSeen[c.code] = liveFactor(c.code);
-  var eff = rateOf(c); var rate = eff.d[convSide] * liveFactor(c.code);
+  var rate = eff.d[convSide] * liveFactor(c.code);
   var amt = parseFloat(document.getElementById("convAmt").value);
   if (isNaN(amt) || amt < 0) amt = 0;
   var box = document.getElementById("convResult");
