@@ -19,7 +19,7 @@ KyatScope သည် ငွေကြေး ၁၀၃ မျိုးအတွက�
 - **Basic calculator:** add, subtract, multiply, divide, and work with percentages. It also works with the keyboard. Its result can be sent into the currency converter as the amount.
 - **Rate chart:** a candlestick chart for the selected currency, with open, high, low, and close values, LIVE, 1D, 1W, and 1M ranges, and a line-chart view.
 - **Global Live crypto:** 201 crypto listings from Binance spot prices, each showing its price in USDT, the 24-hour change, and the 24-hour high and low. The list can be searched and paged through.
-- **Foreign stocks Live:** 237 listings, including the S&P 500 index, listed as NASDAQ / NYSE, with company logos from `logos/`. Each listing shows its price in USD and the daily change in percent, and the list can be searched and paged through.
+- **Foreign stocks Live:** 237 listings, including the S&P 500 index; the other listings are labeled NASDAQ / NYSE. 210 stocks show a company logo from `logos/`; the remaining listings show a letter monogram. Each listing shows its price in USD and the daily change in percent, and the list can be searched and paged through.
 
 ## How to use
 
