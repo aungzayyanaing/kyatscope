@@ -279,7 +279,7 @@ function tvDraw(){
        single flat day while the chart showed a whole range. */
     var rH = -Infinity, rL = Infinity;
     vis.forEach(function(kk){ rH = Math.max(rH, kk.h); rL = Math.min(rL, kk.l); });
-    tvInfo({ o:vis[0].o, h:rH, l:rL, c:last.c, d:vis[0].d, d2:last.d, lt:null }, false, true);
+    tvInfo({ o:vis[0].o, h:rH, l:rL, c:vis[vis.length-1].c, d:vis[0].d, d2:vis[vis.length-1].d, lt:null }, false, true);
   }
   s += '</svg>';
   host.innerHTML = s;
