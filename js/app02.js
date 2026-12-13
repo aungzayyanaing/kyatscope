@@ -462,7 +462,7 @@ function renderConverter(){
   }
   convFactorSeen[c.code] = liveFactor(c.code);
   var rate = eff.d[convSide] * liveFactor(c.code);
-  var amt = parseFloat(document.getElementById("convAmt").value);
+  var rawAmt = document.getElementById("convAmt").value.replace(/[,\s]/g, "");  var amt = /^-?(\d+(\.\d*)?|\.\d+)$/.test(rawAmt) ? parseFloat(rawAmt) : NaN;
   if (isNaN(amt) || amt < 0) amt = 0;
   var box = document.getElementById("convResult");
   var sideWord = convSide === "buy" ? "ဝယ်ဈေး" : "ရောင်းဈေး";
