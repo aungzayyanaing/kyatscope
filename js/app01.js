@@ -113,11 +113,11 @@ var fxQuery = "";
 function fxHay(c){
   return (c.code + " " + c.en + " " + c.name + " " + (c.ctry || "") + " " + (c.kw || "")).toLowerCase();
 }
-function matchesFx(c){
-  if (!fxQuery) return true;
-  var q = fxQuery.toLowerCase().replace(/^\s+|\s+$/g, "");
+function matchesFx(c, query){
+  var raw = query === undefined ? fxQuery : query; if (!raw) return true;
+  var q = String(raw).toLowerCase().replace(/^\s+|\s+$/g, "");
   if (!q) return true;
-  return fxHay(c).indexOf(q) !== -1;
+  /* Multi-word queries match word-by-word, in any order: a code plus a name word ("JPY yen", "USD dollar") used to fall into the empty-search state because those words are not adjacent in the haystack. */ var hay = fxHay(c); return q.split(/\s+/).every(function(w){ return hay.indexOf(w) !== -1; });
 }
 function toMyDigits(n){ return String(n).replace(/\d/g, function(d){ return "၀၁၂၃၄၅၆၇၈၉"[+d]; }); }
 function updateFxCount(shown){
