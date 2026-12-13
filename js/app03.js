@@ -330,7 +330,7 @@ function calcInput(k){
     if (CALC.cur === "-" || CALC.cur === "") CALC.cur = "0";
   } else if (k === "%"){
     var v = parseFloat(CALC.cur) || 0;
-    var base = (CALC.prev !== null && CALC.op) ? CALC.prev : null;
+    var base = (CALC.prev !== null && (CALC.op === "+" || CALC.op === "-")) ? CALC.prev : null;
     v = (base !== null) ? base * v / 100 : v / 100;
     CALC.cur = calcFmtNum(v);
   } else if (k === "C"){ calcReset(); return; }
