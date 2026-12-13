@@ -6,7 +6,7 @@ KyatScope is a static, single-page web app that shows foreign-exchange rates in 
 
 KyatScope သည် ငွေကြေး ၁၀၃ မျိုးအတွက် မြန်မာကျပ် (MMK) လဲလှယ်နှုန်းများကို ပြသသော ဝဘ်အက်ပ်ဖြစ်ပါသည်။ ငွေကြေးလဲလှယ်တွက်ချက်ကိရိယာ၊ နှုန်းထားဂရပ်များ၊ crypto နှင့် အမေရိကန်စတော့အချက်အလက်များလည်း ပါဝင်ပြီး အသုံးပြုသူမျက်နှာပြင်မှာ မြန်မာဘာသာဖြင့် ဖြစ်ပါသည်။ Live demo ကို လက်ရှိတွင် ခေတ္တရပ်နားထားပါသည်။
 
-**Live demo:** https://kyatscope.vercel.app
+**Live demo:** https://kyatscope.vercel.app (currently paused)
 
 ## What it does
 
@@ -23,7 +23,7 @@ KyatScope သည် ငွေကြေး ၁၀၃ မျိုးအတွက�
 
 ## How to use
 
-1. Open the live demo at https://kyatscope.vercel.app — no account or sign-in is needed.
+1. Open the live demo at https://kyatscope.vercel.app — no account or sign-in is needed. (The demo is currently paused.)
 2. Choose **Market** or **Bank** rates, or search for a currency by name, code, or country.
 3. In the converter, pick a currency, enter an amount, and choose the buy rate or the sell rate to see the kyat amount.
 4. Scroll down to the rate chart for the selected currency, and to the crypto and stocks sections.
