@@ -18,7 +18,7 @@ KyatScope သည် ငွေကြေး ၁၀၃ မျိုးအတွက�
 - **Currency converter:** choose a currency and an amount, then calculate the kyat amount using the buy rate or the sell rate. A reverse button swaps the conversion direction.
 - **Basic calculator:** add, subtract, multiply, divide, and work with percentages. It also works with the keyboard. Its result can be sent into the currency converter as the amount.
 - **Rate chart:** a candlestick chart for the selected currency, with open, high, low, and close values, LIVE, 1D, 1W, and 1M ranges, and a line-chart view.
-- **Global Live crypto:** 201 crypto listings from Binance spot prices, each showing its price in USDT, the 24-hour change, and the 24-hour high and low. The list can be searched and paged through.
+- **Global Live crypto:** 201 crypto listings from Binance spot prices, each showing its price in USDT, the 24-hour change, and the 24-hour high and low. The list can be searched and paged through. If Binance is unavailable, the CoinGecko fallback shows 200 listings priced in USD.
 - **Foreign stocks Live:** 237 listings, including the S&P 500 index; the other listings are labeled NASDAQ / NYSE. 210 stocks show a company logo from `logos/`; the remaining listings show a letter monogram. Each listing shows its price in USD and the daily change in percent, and the list can be searched and paged through.
 
 ## How to use
