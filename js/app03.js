@@ -442,11 +442,11 @@ function renderCrypto(changed){
   } else {
     grid.innerHTML = slice.map(function(r){
       var fl = (changed && changed[r.sym]) ? (changed[r.sym] > 0 ? " flash-up" : " flash-down") : "";
-      var dec = cryptoDec(r.price);
+      var dec = cryptoDec(r.price), quote = (CRYPTO.liveSrc === "coingecko" || r.base === "USDT") ? "USD" : "USDT";
       var sel = (typeof LW !== "undefined" && LW.asset && LW.asset.kind === "crypto" && LW.asset.sym === r.sym) ? " sel" : "";
       return '<article class="gl-card asset-card' + sel + '" data-sym="' + r.sym + '" tabindex="0" role="button" aria-label="' + cryptoName(r.base) + ' ဂရပ်ကြည့်ရန်"><div class="gl-top">' + cryptoIconHTML(r.base) +
-        '<div class="gl-names"><span class="nm">' + cryptoName(r.base) + '</span><span class="cd">' + r.base + " / USDT</span></div></div>" +
-        '<div class="gl-price num"><span class="val' + fl + '">' + gFmt(r.price, dec) + '</span> <span class="unit">USDT</span></div>' +
+        '<div class="gl-names"><span class="nm">' + cryptoName(r.base) + '</span><span class="cd">' + r.base + " / " + quote + "</span></div></div>" +
+        '<div class="gl-price num"><span class="val' + fl + '">' + gFmt(r.price, dec) + '</span> <span class="unit">' + quote + '</span></div>' +
         '<div class="gl-foot">' + glTrendHTML(r.pct) + '<span class="gl-range num">24h H ' + gFmt(r.high, dec) + " · L " + gFmt(r.low, dec) + "</span></div></article>";
     }).join("");
     grid.querySelectorAll(".asset-card").forEach(function(card){
@@ -454,7 +454,7 @@ function renderCrypto(changed){
         var sym = card.getAttribute("data-sym");
         var row = null;
         for (var i = 0; i < CRYPTO.rows.length; i++) if (CRYPTO.rows[i].sym === sym){ row = CRYPTO.rows[i]; break; }
-        if (row) lwShow({ kind:"crypto", sym:row.sym, base:row.base, label:cryptoName(row.base) + " (" + row.base + "/USDT)" });
+        if (row) lwShow({ kind:"crypto", sym:row.sym, base:row.base, label:cryptoName(row.base) + " (" + row.base + "/" + ((CRYPTO.liveSrc === "coingecko" || row.base === "USDT") ? "USD" : "USDT") + ")" });
       };
       card.addEventListener("click", open);
       card.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " "){ e.preventDefault(); open(); } });
