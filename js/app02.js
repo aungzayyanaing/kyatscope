@@ -397,7 +397,7 @@ function fillConvOptions(){
   var ordered = popularList().concat(azSort(DATA.filter(function(c){ return !isPopular(c); })));
   var addedKeep = false;
   ordered.forEach(function(c){
-    if (q && fxHay(c).indexOf(q) === -1) return;
+    if (q && !matchesFx(c, q)) return;
     var o = document.createElement("option");
     o.value = c.code; o.textContent = c.name + " (" + c.code + ") · " + (c.ctry || "");
     convSel.appendChild(o);
