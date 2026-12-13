@@ -2,6 +2,10 @@
 
 KyatScope is a static, single-page web app that shows foreign-exchange rates in Myanmar kyat (MMK). The interface is in Burmese, with currency names also given in English.
 
+## မြန်မာဘာသာ အကျဉ်းချုပ်
+
+KyatScope သည် ငွေကြေး ၁၀၃ မျိုးအတွက် မြန်မာကျပ် (MMK) လဲလှယ်နှုန်းများကို ပြသသော ဝဘ်အက်ပ်ဖြစ်ပါသည်။ ငွေကြေးလဲလှယ်တွက်ချက်ကိရိယာ၊ နှုန်းထားဂရပ်များ၊ crypto နှင့် အမေရိကန်စတော့အချက်အလက်များလည်း ပါဝင်ပြီး အသုံးပြုသူမျက်နှာပြင်မှာ မြန်မာဘာသာဖြင့် ဖြစ်ပါသည်။ Live demo ကို လက်ရှိတွင် ခေတ္တရပ်နားထားပါသည်။
+
 **Live demo:** https://kyatscope.vercel.app
 
 ## What it does
