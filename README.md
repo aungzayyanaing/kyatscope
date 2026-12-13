@@ -30,7 +30,7 @@ KyatScope သည် ငွေကြေး ၁၀၃ မျိုးအတွက�
 
 ## Data and scope
 
-- The rates shown when the page loads come from an embedded snapshot in `js/data01.js`, dated 2026-10-30. The market values in that snapshot were checked against EgCurrency's visible buy/sell blocks on 2026-10-30 (see the comment at the top of `js/data01.js`). The app then tries to fetch newer market rates, and the page says so while it is fetching.
+- The rates shown when the page loads come from an embedded snapshot in `js/data01.js`, dated 2026-10-30. The market values for USD, THB, CNY, JPY, KRW, VND, and EUR in that snapshot were checked against EgCurrency's visible buy/sell blocks on 2026-10-30 (see the comment at the top of `js/data01.js`). The app then tries to fetch newer market rates, and the page says so while it is fetching.
 - Rates change over time. The site itself warns visitors to confirm the latest rate before exchanging money. The rates here are indicative only — KyatScope does not buy or sell currency, and it is not financial advice.
 - There is no account, sign-in, or backend in this repository. Everything runs in the browser from the files in this repo.
 
