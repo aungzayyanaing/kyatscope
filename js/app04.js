@@ -354,7 +354,9 @@ function applyAggSource(c, srcName, s, dayId){
   if (!(buy > 0) || !(sell > 0)) return false;
   var cur = c[srcName];
   if (cur && (buy < cur.buy * 0.5 || buy > cur.buy * 2)) return false;
-  /* Stamp this source's day even when the values are unchanged. */
+    /* Never let a stale (cached/relayed) aggregate overwrite or re-stamp a newer snapshot/per-pair rate — applyMarketRate rejects the same case. */   
+    if (dayId && dayId < (c[srcName === "market" ? "mDay" : "bDay"] || SNAP_DAY)) return false;   
+    /* Stamp this source's day even when the values are unchanged. */
   if (dayId){
     c[srcName === "market" ? "mDay" : "bDay"] = dayId;
     if (dayId > LATEST_DAY) LATEST_DAY = dayId;
