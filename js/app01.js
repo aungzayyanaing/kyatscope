@@ -261,7 +261,7 @@ function flagPair(icon, sm){
 var REDUCED = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
 var prevPrices = {};
 function countUp(el, to, forceDec){
-  var dec = (forceDec !== undefined) ? forceDec : ((to % 1 === 0) ? 0 : 2);
+  var dec = (forceDec !== undefined) ? forceDec : ((to !== 0 && Math.abs(to) < 1) ? 4 : ((to % 1 === 0) ? 0 : 2)); /* sub-1 rates keep fmt's 4 decimals (e.g. KHR bank 0.5153, not 0.52) */
   if (REDUCED || !window.requestAnimationFrame){ el.textContent = fmt(to, dec); el.setAttribute("data-v", to); return; }
   var raw = el.getAttribute("data-v");
   /* First render of this element (no genuine previous price): show the
