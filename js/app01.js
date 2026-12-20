@@ -642,6 +642,16 @@ function ltTick(){
 function ltSeedCandles(list){
   if (TV.tf !== "LIVE" || !list.length) return;
   var live = LT.candles.slice(-1);
+  var seedLast = list[list.length - 1];
+  if (live.length && seedLast.lt && seedLast.lt === live[0].lt) {
+    /* The seed's last kline is the still-forming current minute,
+       which ltBuild already pushed as the live candle. Merge it
+       into that candle instead of charting the minute twice. */
+    live[0].o = seedLast.o;
+    live[0].h = Math.max(live[0].h, seedLast.h);
+    live[0].l = Math.min(live[0].l, seedLast.l);
+    list = list.slice(0, -1);
+  }
   LT.candles = list.concat(live);
   LT.seeded = true;
   TV.candles = LT.candles;
