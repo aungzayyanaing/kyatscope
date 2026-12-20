@@ -120,7 +120,6 @@ Date verified: 2026-11-06. Method: official company website only — homepage he
 | JD | JD.com | https://storage.360buyimg.com/jdw-asserts/galaxy/jdei/fin-inv-joygen-app-1778478020444/4d3c5481-f8e8-4f53-97ff-ec9e4099f575/dist/assets/main-logo-new-ad105c5c.jpg | JD.png |
 | JNJ | Johnson & Johnson | https://jnj-content-lab2.brightspotcdn.com/dims4/default/9849760/2147483647/strip/true/crop/499x374+0+63/resize/1005x753!/quality/90/?url=https%3A%2F%2Fjnj-production-jnj.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9a%2F76%2Fbd7b1a4c104486eb82033ce4df92%2Flogo-130-x-130-1.png | JNJ.png |
 | JPM | JPMorgan Chase | https://www.jpmorganchase.com/content/dam/jpmorganchase/images/logos/jpmc-logo.svg | JPM.svg |
-
 | KBH | KB Home | https://www.kbhome.com/images/global/kb-logo.svg | KBH.svg |
 | KDP | Keurig Dr Pepper | https://www.keurigdrpepper.com/wp-content/themes/keurigdrpepper/img/logo.png | KDP.png |
 | KLAC | KLA | https://d1io3yog0oux5.cloudfront.net/_50d63f16d5350a23b8ec3131256a9548/klatencor/files/theme/images/logo.svg | KLAC.svg |
@@ -215,12 +214,10 @@ Date verified: 2026-11-06. Method: official company website only — homepage he
 | UPS | UPS | https://investors.ups.com/_assets/_bde8b72dd2a97b449562d850807b2013/ups/files/theme/site-files/20250710/content/dam/upsstories/images/logo/ups-logo-wo-text.svg | UPS.svg |
 | USB | U.S. Bancorp | https://www.usbank.com/etc.clientlibs/ecm-global/clientlibs/clientlib-resources/resources/images/svg/logo-personal.svg | USB.svg |
 | V | Visa | https://www.visa.com/vcom-assets/content/dam/visa/header/vectorblue.png | V.png |
-
 | WDC | Western Digital | https://www.westerndigital.com/content/dam/store/en-us/assets/home-page/brand-logos/header-main-logo.svg | WDC.svg |
 | WFC | Wells Fargo | https://www17.wellsfargomedia.com/assets/images/logos/wellsfargo/logo_974x1050.png | WFC.png |
 | WHR | Whirlpool | https://www.whirlpoolcorp.com/is/image/content/dam/business-unit/whirlpoolcorp/wp-content/upload/logos/WhirlpoolBRAND-R-2017Logo_2C_B.jpg | WHR.jpg |
 | WMT | Walmart | https://i5.walmartimages.com/dfw/63fd9f59-b3e1/7a569e53-f29a-4c3d-bfaf-6f7a158bfadd/v1/walmartLogo.svg | WMT.svg |
-
 | XOM | Exxon Mobil | https://d1io3yog0oux5.cloudfront.net/_846a550cf4695dce9fa5578132c6e6a1/exxonmobil/logo.png | XOM.png |
 | XPEV | XPeng | https://a-cdn.xpeng.com/website/_next/static/media/logo-white.be6f83f5.svg | XPEV.svg |
 | ZS | Zscaler | https://www.zscaler.com/assets/images/logo_blue.svg | ZS.svg |
