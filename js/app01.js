@@ -4,7 +4,7 @@ var convSide = "buy";
 var convReverse = false;
 
 function fmt(n, dec){
-  if (dec === undefined) dec = (Math.abs(n) < 200 && n % 1 !== 0) ? 2 : (n % 1 === 0 ? 0 : 2);
+  if (dec === undefined) dec = (n !== 0 && Math.abs(n) < 1) ? 4 : (n % 1 === 0 ? 0 : 2);
   return n.toLocaleString("en-US",{minimumFractionDigits:dec, maximumFractionDigits:dec});
 }
 /* VND display precision: VND/MMK is quoted per 1,000 VND at ~180,
