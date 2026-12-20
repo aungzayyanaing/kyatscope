@@ -367,7 +367,7 @@ function applyAggSource(c, srcName, s, dayId){
   if (!cur){
     c[srcName] = { buy: round2(buy), sell: round2(sell), chg: round2(chg), pct: pct };
     changed = true;
-  } else if (Math.abs(cur.buy - buy) >= 0.005 || Math.abs(cur.sell - sell) >= 0.005){
+  } else if (Math.abs(cur.buy - buy) >= 0.005 || Math.abs(cur.sell - sell) >= 0.005 || cur.chg !== round2(chg) || cur.pct !== pct){
     cur.buy = round2(buy); cur.sell = round2(sell);
     cur.chg = round2(chg); cur.pct = pct;
     changed = true;
