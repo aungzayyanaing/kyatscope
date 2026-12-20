@@ -537,7 +537,7 @@ function fetchGlobal(){
         var s = row.symbol;
         if (s === "USDTUSD"){ usdt = row; return; }
         if (s.slice(-4) !== "USDT") return;
-        if (/(UP|DOWN|BULL|BEAR)USDT$/.test(s)) return;
+        if (/^.{3,}(UP|DOWN|BULL|BEAR)USDT$/.test(s)) return;
         var p = parseFloat(row.lastPrice);
         if (isNaN(p) || p <= 0) return;
         out.push({ sym:s, base:s.slice(0, -4), price:p, pct:parseFloat(row.priceChangePercent) || 0, high:parseFloat(row.highPrice) || p, low:parseFloat(row.lowPrice) || p, vol:parseFloat(row.quoteVolume) || 0 });
