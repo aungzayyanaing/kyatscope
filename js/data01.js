@@ -198,7 +198,7 @@ DATA.push({ code:"LRD", name:"လိုက်ဘေးရီးယား ဒေ�
     bank:{buy:12.3734, sell:12.2864, chg:0, pct:0} });
 DATA.push({ code:"UYU", name:"ဥရုဂွေး ပီဆို", en:"Uruguayan Peso", sym:"$U", unit:1, icon:"uy", ctry:"Uruguay", kw:"ဥရုဂွေး",
     bank:{buy:55.0587, sell:48.9991, chg:0, pct:0} });
-DATA.push({ code:"XOF", name:"အနောက်အာဖရိက CFA ဖရန့်", en:"CFA Franc BCEAO", sym:"CFA", unit:1, icon:"bf", ctry:"Senegal — West Africa (BCEAO)", kw:"ဆီနီဂေါ အနောက်အာဖရိက CFA Burkina",
+DATA.push({ code:"XOF", name:"အနောက်အာဖရိက CFA ဖရန့်", en:"CFA Franc BCEAO", sym:"CFA", unit:1, icon:"bf", ctry:"Burkina Faso — West Africa (BCEAO)", kw:"ဆီနီဂေါ အနောက်အာဖရိက CFA Burkina",
     bank:{buy:3.5535, sell:3.5358, chg:0, pct:0} });
 DATA.push({ code:"ARS", name:"အာဂျင်တီးနား ပီဆို", en:"Argentine Peso", sym:"$", unit:1, icon:"ar", ctry:"Argentina", kw:"အာဂျင်တီးနား",
     bank:{buy:1.3666, sell:1.3624, chg:0, pct:0} });
