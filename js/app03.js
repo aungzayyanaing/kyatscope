@@ -1007,7 +1007,7 @@ function lwLoadData(asset, seq, done){
   if (asset.kind === "fx"){
     /* Same source rule as the main chart (tvSetSeries): the active
        mode's history when it exists, else the other source. The old
-       code always read _market — the 65 bank-only currencies have
+       code always read _market — the 62 bank-only currencies have
        no _market series at all, so opening the Line chart for one
        drew an empty chart under a caption claiming a line chart.
        A series that is empty in both sources reports no data, so
