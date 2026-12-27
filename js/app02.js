@@ -837,7 +837,7 @@ function bnFeedRows(rows){
 }
 function bnSocket(){
   if (!("WebSocket" in window)) return;
-  var syms = ["EURUSDT","USDTTHB","USDTIDR","USDTBRL","USDTZAR","USDTAED","USDTMXN","USDTTRY","USDTKZT","USDTARS","USDTUSD","BTCUSDT","BTCJPY","BTCEUR","BTCTHB","BTCBRL","ETHUSDT","BNBUSDT","SOLUSDT","XRPUSDT"];
+  var syms = ["EURUSDT","USDTTHB","USDTIDR","USDTBRL","USDTZAR","USDTAED","USDTMXN","USDTTRY","USDTKZT","USDTARS","USDTUSD","BTCUSDT","BTCJPY","BTCEUR","BTCTHB","BTCIDR","BTCBRL","BTCZAR","BTCMXN","BTCTRY","BTCARS","ETHUSDT","BNBUSDT","SOLUSDT","XRPUSDT"];
   var url = "wss://stream.binance.com:9443/stream?streams=" + syms.map(function(s){ return s.toLowerCase() + "@miniTicker"; }).join("/") + "/usdtaed@bookTicker";
   var ws;
   try { ws = new WebSocket(url); } catch (e) { return; }
