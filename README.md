@@ -74,6 +74,7 @@ js/
              App logic: rates, converter, calculator, chart, crypto, and stocks
 logos/       Company logos for the stocks section, named by ticker (for example, AAPL, MSFT)
 LICENSE      MIT License
+DAILY_LOG.md Daily exchange-rate log
 ```
 
 ## License
