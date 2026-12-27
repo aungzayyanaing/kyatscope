@@ -211,7 +211,7 @@ DATA.push({ code:"UAH", name:"ယူကရိန်း ဟရစ်ဗ်နီ�
 DATA.push({ code:"ALL", name:"အယ်လ်ဘေးနီးယား လက်", en:"Albanian Lek", sym:"L", unit:1, icon:"al", ctry:"Albania", kw:"အယ်လ်ဘေးနီးယား",
     bank:{buy:25.7456, sell:25.7456, chg:0, pct:0} });
 DATA.push({ code:"DJF", name:"ဂျီဘူတီ ဖရန့်", en:"Djiboutian Franc", sym:"Fdj", unit:1, icon:"dj", ctry:"Djibouti", kw:"ဂျီဘူတီ",
-    bank:{buy:13.0425, sell:13.0425, chg:0, pct:0} });
+    bank:{buy:11.8458, sell:11.7867, chg:0, pct:0} });
 DATA.push({ code:"STN", name:"ဆာအိုတိုမေ ဒိုဘရာ", en:"São Tomé and Príncipe Dobra", sym:"Db", unit:1, icon:"st", ctry:"São Tomé and Príncipe", kw:"ဆာအိုတိုမေ Sao Tome",
     bank:{buy:95.2369, sell:94.7631, chg:0.1444, pct:0.15} });
 DATA.push({ code:"TTD", name:"ထရီနီဒတ် ဒေါ်လာ", en:"Trinidad and Tobago Dollar", sym:"TT$", unit:1, icon:"tt", ctry:"Trinidad and Tobago", kw:"ထရီနီဒတ်",
