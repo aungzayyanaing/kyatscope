@@ -83,7 +83,7 @@ DATA.push({ code:"KES", name:"ကင်ညာ ရှီလင်", en:"Kenyan Sh
 DATA.push({ code:"LAK", name:"လာအို ကစ်", en:"Laotian Kip", sym:"₭", unit:1000, icon:"la", ctry:"Laos", kw:"လာအို",
     market:{buy:210, sell:210, chg:0, pct:0},
     bank:{buy:93.5332, sell:93.0667, chg:0, pct:0} });
-DATA.push({ code:"BRL", name:"ဘရာဇီး ရီယယ်", en:"Brazilian Real", sym:"R", unit:1, icon:"br", ctry:"Brazil", kw:"ဘရာဇီး",
+DATA.push({ code:"BRL", name:"ဘရာဇီး ရီယယ်", en:"Brazilian Real", sym:"R$", unit:1, icon:"br", ctry:"Brazil", kw:"ဘရာဇီး",
     market:{buy:879.29, sell:870.5, chg:6.13, pct:0.7},
     bank:{buy:393.371, sell:391.409, chg:0, pct:0} });
 DATA.push({ code:"RUB", name:"ရုရှား ရူဘယ်", en:"Russian Ruble", sym:"₽", unit:1, icon:"ru", ctry:"Russia", kw:"ရုရှား",
@@ -124,7 +124,7 @@ DATA.push({ code:"SEK", name:"ဆွီဒင် ခရိုနာ", en:"Swedis
     bank:{buy:211.5776, sell:210.5224, chg:0, pct:0} });
 DATA.push({ code:"WST", name:"ဆာမိုအာ တာလာ", en:"Samoan Tala", sym:"WS$", unit:1, icon:"ws", ctry:"Samoa", kw:"ဆာမိုအာ",
     bank:{buy:811.7897, sell:731.8939, chg:-2.5064, pct:-0.31} });
-DATA.push({ code:"SBD", name:"ဆိုလိုမွန် ကျွန်း ဒေါ်လာ", en:"Solomon Islands Dollar", sym:"SI", unit:1, icon:"sb", ctry:"Solomon Islands", kw:"ဆိုလိုမွန်",
+DATA.push({ code:"SBD", name:"ဆိုလိုမွန် ကျွန်း ဒေါ်လာ", en:"Solomon Islands Dollar", sym:"SI$", unit:1, icon:"sb", ctry:"Solomon Islands", kw:"ဆိုလိုမွန်",
     bank:{buy:288.7911, sell:237.3408, chg:-0.2785, pct:-0.1} });
 DATA.push({ code:"MOP", name:"မကာအို ပါတာကာ", en:"Macanese Pataca", sym:"MOP", unit:1, icon:"mo", ctry:"Macau", kw:"မကာအို",
     bank:{buy:259.5187, sell:259.5187, chg:-0.239, pct:-0.09} });
@@ -214,7 +214,7 @@ DATA.push({ code:"DJF", name:"ဂျီဘူတီ ဖရန့်", en:"Djibou
     bank:{buy:13.0425, sell:13.0425, chg:0, pct:0} });
 DATA.push({ code:"STN", name:"ဆာအိုတိုမေ ဒိုဘရာ", en:"São Tomé and Príncipe Dobra", sym:"Db", unit:1, icon:"st", ctry:"São Tomé and Príncipe", kw:"ဆာအိုတိုမေ Sao Tome",
     bank:{buy:95.2369, sell:94.7631, chg:0.1444, pct:0.15} });
-DATA.push({ code:"TTD", name:"ထရီနီဒတ် ဒေါ်လာ", en:"Trinidad and Tobago Dollar", sym:"TT", unit:1, icon:"tt", ctry:"Trinidad and Tobago", kw:"ထရီနီဒတ်",
+DATA.push({ code:"TTD", name:"ထရီနီဒတ် ဒေါ်လာ", en:"Trinidad and Tobago Dollar", sym:"TT$", unit:1, icon:"tt", ctry:"Trinidad and Tobago", kw:"ထရီနီဒတ်",
     bank:{buy:312.4399, sell:290.4555, chg:0, pct:0} });
 DATA.push({ code:"AFN", name:"အာဖဂန် အာဖဂနီ", en:"Afghan Afghani", sym:"؋", unit:1, icon:"af", ctry:"Afghanistan", kw:"အာဖဂန်နစ္စတန်",
     bank:{buy:32.8095, sell:32.6661, chg:0.0222, pct:0.07} });
