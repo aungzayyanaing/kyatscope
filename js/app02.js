@@ -378,7 +378,7 @@ function renderTable(){
     html += '<tr>' +
       '<td data-l="">' + flagPair(c.icon, true) + ' ' + c.name + ' · ' + c.code + (c.unit > 1 ? ' <span style="color:var(--ink-3);font-weight:400;font-size:12px">(' + fmt(c.unit,0) + ' ယူနစ်)</span>' : '') + (m && m.buy === m.sell ? ' <span class="single-note">ဝယ် = ရောင်း</span>' : '') + '</td>' +
       mCell + bCell +
-      '<td data-l="ကွာဟချက်" class="num">' + (g === null ? '—' : '+' + g.toFixed(1) + '%') + '</td></tr>';
+      '<td data-l="ကွာဟချက်" class="num">' + (g === null ? '—' : (g > 0 ? '+' : '') + g.toFixed(1) + '%') + '</td></tr>';
   });
   if (!shown) html = '<tr><td colspan="7" style="text-align:center;color:var(--ink-2)">ရှာမတွေ့ပါ — တခြား နာမည်၊ code သို့မဟုတ် နိုင်ငံနာမည်နဲ့ ထပ်ရှာကြည့်ပါ။</td></tr>';
   tb.innerHTML = html;
