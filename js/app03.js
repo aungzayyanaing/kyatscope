@@ -493,9 +493,9 @@ function fetchCGMarkets(replaceRows){
     .then(function(r){ if (!r.ok) throw new Error("bad"); return r.json(); })
     .then(function(list){
       if (!list || !list.length) return false;
-      list.forEach(function(c){
+      CRYPTO.cgMap = {}; list.forEach(function(c){
         var sym = (c.symbol || "").toUpperCase();
-        if (sym) CRYPTO.cgMap[sym] = { name:c.name, image:c.image, id:c.id };
+        if (sym && !CRYPTO.cgMap[sym]) CRYPTO.cgMap[sym] = { name:c.name, image:c.image, id:c.id };
       });
       if (replaceRows){
         var rows = list.slice(0, 200).map(function(c){
