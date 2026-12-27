@@ -350,7 +350,7 @@ function firstAggregate(urls){
 }
 function applyAggSource(c, srcName, s, dayId){
   if (!s) return false;
-  var buy = parseFloat(s.buy), sell = parseFloat(s.sell);
+  var buy = parseFloat(String(s.buy).replace(/,/g, "")), sell = parseFloat(String(s.sell).replace(/,/g, ""));
   if (!(buy > 0) || !(sell > 0)) return false;
   var cur = c[srcName];
   if (cur && (buy < cur.buy * 0.5 || buy > cur.buy * 2)) return false;
