@@ -787,7 +787,7 @@ function stockLoadCache(){
   } catch (e) {}
 }
 function stockRetryFailed(){
-  var syms = STOCK.failedSyms.slice(0, 20);
+  var syms = STOCK.failedSyms.splice(0, 20); STOCK.failedSyms.push.apply(STOCK.failedSyms, syms); /* rotate: persistently failing symbols must not starve the rest of the retry queue */
   if (!syms.length) return;
   stockFetchBatch(syms).then(function(results){
     stockApplyResults(results);
