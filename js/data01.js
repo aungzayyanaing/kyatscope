@@ -131,7 +131,7 @@ DATA.push({ code:"MOP", name:"မကာအို ပါတာကာ", en:"Macane
 DATA.push({ code:"PGK", name:"ပါပူအာ နယူးဂီနီ ကီနာ", en:"Papua New Guinean Kina", sym:"K", unit:1, icon:"pg", ctry:"Papua New Guinea", kw:"ပါပူအာ",
     bank:{buy:566.4426, sell:464.046, chg:-0.557, pct:-0.1} });
 DATA.push({ code:"NGN", name:"နိုင်ဂျီးရီးယား နိုင်းရာ", en:"Nigerian Naira", sym:"₦", unit:1, icon:"ng", ctry:"Nigeria", kw:"နိုင်ဂျီးရီးယား",
-    bank:{buy:1.5562, sell:1.5628, chg:0, pct:0} });
+    bank:{buy:1.5562, sell:1.5485, chg:0, pct:0} });
 DATA.push({ code:"AED", name:"ယူအေအီး ဒီဟမ်", en:"UAE Dirham", sym:"د.إ", unit:1, icon:"ae", ctry:"United Arab Emirates", kw:"ဒူဘိုင်း UAE အာရပ် Dubai",
     bank:{buy:589.7925, sell:549.77, chg:0, pct:0} });
 DATA.push({ code:"VUV", name:"ဗနူအာတူ ဗာတူ", en:"Vanuatu Vatu", sym:"VT", unit:1, icon:"vu", ctry:"Vanuatu", kw:"ဗနူအာတူ",
@@ -149,7 +149,7 @@ DATA.push({ code:"XAF", name:"ဗဟိုအာဖရိက CFA ဖရန့်
 DATA.push({ code:"TJS", name:"တာဂျစ် ဆိုမိုနီ", en:"Tajikistani Somoni", sym:"ЅМ", unit:1, icon:"tj", ctry:"Tajikistan", kw:"တာဂျစ်ကစ္စတန်",
     bank:{buy:227.908, sell:227.908, chg:0, pct:0} });
 DATA.push({ code:"MXN", name:"မက္ကဆီကို ပီဆို", en:"Mexican Peso", sym:"$", unit:1, icon:"mx", ctry:"Mexico", kw:"မက္ကဆီကို",
-    bank:{buy:111.6946, sell:112.2108, chg:-0.4449, pct:-0.4} });
+    bank:{buy:111.6946, sell:111.1389, chg:-0.4449, pct:-0.4} });
 DATA.push({ code:"TRY", name:"တူရကီ လီရာ", en:"Turkish Lira", sym:"₺", unit:1, icon:"tr", ctry:"Turkey (Türkiye)", kw:"တူရကီ",
     bank:{buy:42.1643, sell:42.0632, chg:0, pct:0} });
 DATA.push({ code:"ISK", name:"အိုက်စလန် ခရိုနာ", en:"Icelandic Króna", sym:"kr", unit:1, icon:"is", ctry:"Iceland", kw:"အိုက်စလန်",
@@ -189,7 +189,7 @@ DATA.push({ code:"FJD", name:"ဖီဂျီ ဒေါ်လာ", en:"Fijian Do
 DATA.push({ code:"JOD", name:"ဂျော်ဒန် ဒီနာ", en:"Jordanian Dinar", sym:"د.ا", unit:1, icon:"jo", ctry:"Jordan", kw:"ဂျော်ဒန်",
     bank:{buy:2986.4562, sell:2938.4038, chg:9.5771, pct:0.32} });
 DATA.push({ code:"KGS", name:"ကာဂျစ် ဆိုမ်", en:"Kyrgyzstani Som", sym:"с", unit:1, icon:"kg", ctry:"Kyrgyzstan", kw:"ကာဂျစ္စတန်",
-    bank:{buy:23.7479, sell:23.8669, chg:0, pct:0} });
+    bank:{buy:23.7479, sell:23.6298, chg:0, pct:0} });
 DATA.push({ code:"SRD", name:"ဆူရီနမ် ဒေါ်လာ", en:"Surinamese Dollar", sym:"$", unit:1, icon:"sr", ctry:"Suriname", kw:"ဆူရီနမ်",
     bank:{buy:56.0322, sell:55.1854, chg:0, pct:0} });
 DATA.push({ code:"KZT", name:"ကာဇက် တန်ဂီ", en:"Kazakhstani Tenge", sym:"₸", unit:1, icon:"kz", ctry:"Kazakhstan", kw:"ကာဇက်စတန်",
@@ -199,13 +199,13 @@ DATA.push({ code:"LRD", name:"လိုက်ဘေးရီးယား ဒေ�
 DATA.push({ code:"UYU", name:"ဥရုဂွေး ပီဆို", en:"Uruguayan Peso", sym:"$U", unit:1, icon:"uy", ctry:"Uruguay", kw:"ဥရုဂွေး",
     bank:{buy:55.0587, sell:48.9991, chg:0, pct:0} });
 DATA.push({ code:"XOF", name:"အနောက်အာဖရိက CFA ဖရန့်", en:"CFA Franc BCEAO", sym:"CFA", unit:1, icon:"bf", ctry:"Senegal — West Africa (BCEAO)", kw:"ဆီနီဂေါ အနောက်အာဖရိက CFA Burkina",
-    bank:{buy:3.5535, sell:3.5713, chg:0, pct:0} });
+    bank:{buy:3.5535, sell:3.5358, chg:0, pct:0} });
 DATA.push({ code:"ARS", name:"အာဂျင်တီးနား ပီဆို", en:"Argentine Peso", sym:"$", unit:1, icon:"ar", ctry:"Argentina", kw:"အာဂျင်တီးနား",
     bank:{buy:1.3666, sell:1.3624, chg:0, pct:0} });
 DATA.push({ code:"BBD", name:"ဘာဘေးဒိုး ဒေါ်လာ", en:"Barbadian Dollar", sym:"$", unit:1, icon:"bb", ctry:"Barbados", kw:"ဘာဘေးဒိုး",
     bank:{buy:1067.9003, sell:1029.8902, chg:0, pct:0} });
 DATA.push({ code:"KMF", name:"ကိုမိုရို ဖရန့်", en:"Comorian Franc", sym:"CF", unit:1, icon:"km", ctry:"Comoros", kw:"ကိုမိုရို",
-    bank:{buy:4.8354, sell:4.8596, chg:0, pct:0} });
+    bank:{buy:4.8354, sell:4.8113, chg:0, pct:0} });
 DATA.push({ code:"UAH", name:"ယူကရိန်း ဟရစ်ဗ်နီးယား", en:"Ukrainian Hryvnia", sym:"₴", unit:1, icon:"ua", ctry:"Ukraine", kw:"ယူကရိန်း",
     bank:{buy:46.43, sell:46.1961, chg:0, pct:0} });
 DATA.push({ code:"ALL", name:"အယ်လ်ဘေးနီးယား လက်", en:"Albanian Lek", sym:"L", unit:1, icon:"al", ctry:"Albania", kw:"အယ်လ်ဘေးနီးယား",
@@ -213,7 +213,7 @@ DATA.push({ code:"ALL", name:"အယ်လ်ဘေးနီးယား လက�
 DATA.push({ code:"DJF", name:"ဂျီဘူတီ ဖရန့်", en:"Djiboutian Franc", sym:"Fdj", unit:1, icon:"dj", ctry:"Djibouti", kw:"ဂျီဘူတီ",
     bank:{buy:13.0425, sell:13.0425, chg:0, pct:0} });
 DATA.push({ code:"STN", name:"ဆာအိုတိုမေ ဒိုဘရာ", en:"São Tomé and Príncipe Dobra", sym:"Db", unit:1, icon:"st", ctry:"São Tomé and Príncipe", kw:"ဆာအိုတိုမေ Sao Tome",
-    bank:{buy:95.2369, sell:95.7143, chg:0.1444, pct:0.15} });
+    bank:{buy:95.2369, sell:94.7631, chg:0.1444, pct:0.15} });
 DATA.push({ code:"TTD", name:"ထရီနီဒတ် ဒေါ်လာ", en:"Trinidad and Tobago Dollar", sym:"TT", unit:1, icon:"tt", ctry:"Trinidad and Tobago", kw:"ထရီနီဒတ်",
     bank:{buy:312.4399, sell:290.4555, chg:0, pct:0} });
 DATA.push({ code:"AFN", name:"အာဖဂန် အာဖဂနီ", en:"Afghan Afghani", sym:"؋", unit:1, icon:"af", ctry:"Afghanistan", kw:"အာဖဂန်နစ္စတန်",
