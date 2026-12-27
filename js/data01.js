@@ -72,7 +72,7 @@ DATA.push({ code:"BDT", name:"ဘင်္ဂလားဒေ့ရှ် တာ�
     market:{buy:36.3, sell:35.93, chg:1.53, pct:4.4},
     bank:{buy:16.9523, sell:16.8677, chg:0, pct:0} });
 DATA.push({ code:"INR", name:"အိန္ဒိယ ရူပီး", en:"Indian Rupee", sym:"₹", unit:1, icon:"in", ctry:"India", kw:"အိန္ဒိယ",
-    market:{buy:38.33, sell:37.95, chg:-11.55, pct:-23.16},
+    market:{buy:49.88, sell:49.39, chg:0, pct:0},
     bank:{buy:22.1151, sell:22.0049, chg:0, pct:0} });
 DATA.push({ code:"KWD", name:"ကူဝိတ် ဒီနာ", en:"Kuwaiti Dinar", sym:"د.ك", unit:1, icon:"kw", ctry:"Kuwait", kw:"ကူဝိတ်",
     market:{buy:15282.2, sell:15129.38, chg:154.81, pct:1.02},
