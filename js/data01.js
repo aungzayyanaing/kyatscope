@@ -54,7 +54,7 @@ DATA.push({ code:"RSD", name:"ဆားဘီးယား ဒီနာ", en:"Ser
     market:{buy:43.82, sell:43.38, chg:0.43, pct:0.99},
     bank:{buy:19.9397, sell:19.8403, chg:0, pct:0} });
 DATA.push({ code:"BND", name:"ဘရူနိုင်း ဒေါ်လာ", en:"Brunei Dollar", sym:"B$", unit:1, icon:"bn", ctry:"Brunei", kw:"ဘရူနိုင်း",
-    market:{buy:2881.52, sell:2852.71, chg:20.07, pct:0.7},
+    market:{buy:3736.98, sell:3699.61, chg:26.04, pct:0.7},
     bank:{buy:1642.2253, sell:1634.0347, chg:0, pct:0} });
 DATA.push({ code:"HKD", name:"ဟောင်ကောင် ဒေါ်လာ", en:"Hong Kong Dollar", sym:"HK$", unit:100, icon:"hk", ctry:"Hong Kong", kw:"ဟောင်ကောင်",
     market:{buy:61012, sell:60402, chg:425, pct:0.7},
