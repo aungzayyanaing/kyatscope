@@ -1002,7 +1002,7 @@ function lwSetCaption(){
 function lwDayIdToISO(d){
   return d.slice(0, 4) + "-" + d.slice(4, 6) + "-" + d.slice(6, 8);
 }
-function lwLoadData(asset, done){
+function lwLoadData(asset, seq, done){
   LW.lineData = null; LW.candleData = null;
   if (asset.kind === "fx"){
     /* Same source rule as the main chart (tvSetSeries): the active
@@ -1065,21 +1065,21 @@ function lwLoadData(asset, done){
       fetch(hosts[i] + path, { cache:"no-store" }).then(function(res){
         if (!res.ok) throw new Error("bad");
         return res.json();
-      }).then(function(kl){
+      }).then(function(kl){ if (seq !== LW.seq) return;
         if (!kl || !kl.length) throw new Error("empty");
         LW.candleData = kl.map(function(k){
           return { time: Math.floor(k[0] / 1000), open: parseFloat(k[1]), high: parseFloat(k[2]), low: parseFloat(k[3]), close: parseFloat(k[4]) };
         });
         LW.lineData = LW.candleData.map(function(c){ return { time: c.time, value: c.close }; });
         done(true);
-      }).catch(function(){ attempt(i + 1); });
+      }).catch(function(){ if (seq !== LW.seq) return; attempt(i + 1); });
     })(0);
     return;
   }
   done(false);
 }
 function lwShow(asset){
-  LW.asset = asset;
+  LW.asset = asset; var seq = (LW.seq = (LW.seq || 0) + 1);
   var wrap = document.getElementById("lwWrap");
   if (wrap) wrap.hidden = false;
   var lab = document.getElementById("lwAsset");
@@ -1088,7 +1088,7 @@ function lwShow(asset){
   if (st) st.textContent = "ဂရပ် တင်နေပါတယ်…";
   if (typeof renderCrypto === "function" && CRYPTO.rows.length) renderCrypto({});
   if (typeof renderStocks === "function") renderStocks();
-  lwEnsureLib(function(ok){
+  lwEnsureLib(function(ok){ if (seq !== LW.seq) return;
     if (!ok){
       if (st) st.textContent = "ဂရပ်စာကြည့်တိုက် တင်မရသေးပါ — အင်တာနက် စစ်ပြီး Crypto / စတော့ ကတ်ကို ထပ်နှိပ်ကြည့်ပါ။";
       return;
@@ -1100,7 +1100,7 @@ function lwShow(asset){
       if (st) st.textContent = "ဂရပ် ဖွင့်မရသေးပါ — စာမျက်နှာကို refresh လုပ်ကြည့်ပါ။";
       return;
     }
-    lwLoadData(asset, function(got){
+    lwLoadData(asset, seq, function(got){
       if (!got){
         lwSetSeries(); /* clear the previous asset's chart, if any */
         if (st) st.textContent = "ဒီအရာအတွက် ဂရပ်ဒေတာ မရသေးပါ — ခဏနေမှ ထပ်ကြိုးစားပါ။";
