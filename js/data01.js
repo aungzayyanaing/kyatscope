@@ -230,7 +230,7 @@ DATA.push({ code:"AOA", name:"အန်ဂိုလာ ကွမ်ဇာ", en:"
     bank:{buy:2.2183, sell:2.1655, chg:0, pct:0} });
 DATA.push({ code:"AZN", name:"အဇာဘိုင်ဂျန် မနတ်", en:"Azerbaijani Manat", sym:"₼", unit:1, icon:"az", ctry:"Azerbaijan", kw:"အဇာဘိုင်ဂျန်",
     bank:{buy:1260.6928, sell:1206.3921, chg:-2.287, pct:-0.18} });
-DATA.push({ code:"BOB", name:"ဘိုလီးဗီးယား နို", en:"Bolivian Boliviano", sym:"Bs", unit:1, icon:"bo", ctry:"Bolivia", kw:"ဘိုလီးဗီးယား",
+DATA.push({ code:"BOB", name:"ဘိုလီးဗီးယား ဘိုလီဗီယာနို", en:"Bolivian Boliviano", sym:"Bs", unit:1, icon:"bo", ctry:"Bolivia", kw:"ဘိုလီးဗီးယား",
     bank:{buy:173.2673, sell:173.2673, chg:-1.4415, pct:-0.83} });
 DATA.push({ code:"CLP", name:"ချီလီ ပီဆို", en:"Chilean Peso", sym:"$", unit:1, icon:"cl", ctry:"Chile", kw:"ချီလီ",
     bank:{buy:2.1226, sell:2.1226, chg:0.0029, pct:0.14} });
