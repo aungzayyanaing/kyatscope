@@ -367,7 +367,7 @@ function calcInput(k){
     var ae = document.activeElement;
     var inField = ae && (ae.tagName === "INPUT" || ae.tagName === "SELECT" || ae.tagName === "TEXTAREA");
     var inCalc = ae && document.getElementById("calcPanel") && document.getElementById("calcPanel").contains(ae);
-    if (inField && !inCalc) return;
+    if (inField && !inCalc) return; if (e.ctrlKey || e.metaKey || e.altKey) return; if (e.key === "Enter" && ae && (ae.tagName === "BUTTON" || ae.tagName === "A" || (ae.getAttribute && ae.getAttribute("role") === "button"))) return;
     var map = { "+":"+","-":"-","*":"*","/":"/","%":"%",".":".","Enter":"=","=":"=","Backspace":"back","Escape":"C","c":"C","C":"C" };
     if ((e.key >= "0" && e.key <= "9") || map[e.key] !== undefined){
       if (e.key === "/" ) e.preventDefault();
