@@ -288,10 +288,10 @@ function renderTicker(){
   if (!track) return;
   var items = "";
   DATA.forEach(function(c){
-    var d = rateOf(c).d;
+    var eff = rateOf(c), d = eff.d;
     items += '<span class="t-item">' + flagPair(c.icon, true) + '<span class="cd">' + c.code + '/MMK</span>' +
       '<span class="num">' + fmtFx(d.buy * liveFactor(c.code), c.code) + '</span>' + (c.unit > 1 ? '<span class="t-unit">/' + fmt(c.unit, 0) + '</span>' : '') +
-      fxTrendHTML(d.pct) + '</span>';
+      (eff.src !== mode ? '<span class="t-unit">' + (eff.src === "bank" ? "ဘဏ်ဈေး" : "ဈေးကွက်ဈေး") + '</span>' : '') + fxTrendHTML(d.pct) + '</span>';
   });
   track.innerHTML = '<div class="t-group">' + items + '</div><div class="t-group" aria-hidden="true">' + items + '</div>';
   track.style.animationDuration = Math.max(30, DATA.length * 2.2) + "s";
